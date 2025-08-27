@@ -1,0 +1,19 @@
+package com.fullstack.dao;
+
+import java.util.List;
+
+import com.fullstack.entity.Customer;
+
+public interface ICustomerDao {
+
+	void createCustomer(Customer customer);
+
+	Customer findById(int custId);
+
+	List<Customer> findAll();
+
+	void update(int custId, Customer customer);
+
+	void deleteById(int custId);
+
+}
